@@ -1,13 +1,1 @@
-#Include ~/.ssh/1Password/config
-
-#Host *
-#       IdentityAgent ~/.1password/agent.sock
-
-Host homeserver
-    HostName ssh.matthewthomas.cc
-    User matt
-    ProxyCommand /usr/local/bin/cloudflared  access ssh --hostname %h
-
-Host mattdavidthomas.github.com
-HostName github.com
-IdentityFile ~/.ssh/mattdavidthomas_github
+Include ~/.ssh/1Password/config

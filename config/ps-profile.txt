@@ -1,0 +1,29 @@
+# function prompt {"PS " + (get-location).drive.name+":\...\"+ $( ( get-item $pwd ).Name ) +">"}
+# Import the Chocolatey Profile that contains the necessary code to enable
+# tab-completions to function for `choco`.
+# Be aware that if you are missing these lines from your profile, tab completion
+# for `choco` will not function.
+# See https://ch0.co/tab-completion for details.
+[console]::OutputEncoding = [System.Text.Encoding]::UTF8
+$ChocolateyProfile = "$env:ChocolateyInstall\helpers\chocolateyProfile.psm1"
+if (Test-Path($ChocolateyProfile)) {
+  Import-Module "$ChocolateyProfile"
+}
+
+$env:SSH_AUTH_SOCK="\\.\pipe\openssh-ssh-agent"
+
+function prompt {
+    # Check if running as Administrator
+    $isAdmin = ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
+    
+    if ($isAdmin) {
+        Write-Host "[ADMIN] " -ForegroundColor Red -NoNewline
+    }
+
+    $currentDir = Split-Path $pwd -Leaf
+    
+    Write-Host (Get-Date -Format "HH:mm:ss") -ForegroundColor DarkGray -NoNewline
+    Write-Host " [$currentDir]" -ForegroundColor Cyan -NoNewline
+    
+	return " :: "
+}

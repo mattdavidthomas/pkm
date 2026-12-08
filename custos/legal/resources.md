@@ -1,0 +1,15 @@
+https://www5.austlii.edu.au/au/legis/cth/consol_act/ca1968133/s35.html
+https://sharongivoni.com.au/who-owns-copyright-your-employee-or-your-contractor/
+https://sharongivoni.com.au/beware-assigning-copyright-and-losing-control-of-your-work/
+https://www.ipaustralia.gov.au/
+https://www.nfplaw.org.au/free-resources
+https://jade.io/article/572544
+https://anzlaw.thomsonreuters.com/w-014-9830?transitionType=Default&contextData=(sc.Default)&firstPage=true
+https://www.education.gov.au/hercip/higher-education-research-commercialisation-intellectual-property-framework-practical-guide/4-individual-pathways-guidance/4-4-licensing-ip#toc-when-to-use-a-variation-agreement
+https://www.education.gov.au/hercip/higher-education-research-commercialisation-intellectual-property-framework-practical-guide/5-individual-template-guides/5-11-assignment-agreement
+https://swslawyers.com.au/who-owns-the-copyright-in-work-created-by-an-employee/
+https://www.lexology.com/library/detail.aspx?g=e25d2cc8-7739-4006-96c8-6278eb23c51d
+https://www.claytonutz.com/insights/2010/march/employers-employees-and-intellectual-property-the-saga-of-university-of-western-australia-v-gray
+https://manuals.ipaustralia.gov.au/patent/7.2.8.5-relevant-cases
+https://www.legal500.com/intelligence/australia/intellectual-property/the-importance-of-being-specific-ip-ownership-in-employee-contracts
+https://www.lawcentrallegal.com.au/article.asp?ArticleID=1431

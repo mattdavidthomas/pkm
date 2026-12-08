@@ -4,9 +4,10 @@
 - Creators automatically own copyright
 	- **except** *"work created by an employee for an employer in the course of their employment by an organisation – in these circumstances the employer organisation will generally own copyright in the work"*
 	- Copyright Act: **employer owns materials created by an employee *in the course of their employment***
+	- 
 # Moral Rights
 - Author has rights to be properly attributed, not have it falsely attributed to someone else, not have material treated in a derogatory way
-
+- 
 # Selling and Licensing IP
 - Consider IP definition, amount paid (**consideration**), duration of trade out or hand over period, warranties and indemnities as to IP ownership and confirmation it doesn't infringe third party rights
 	- permitted uses
@@ -20,19 +21,28 @@
 	- performance obligations of licensee
 	- confidentiality obligations
 
-
-https://www5.austlii.edu.au/au/legis/cth/consol_act/ca1968133/s35.html
-https://sharongivoni.com.au/who-owns-copyright-your-employee-or-your-contractor/
-https://sharongivoni.com.au/beware-assigning-copyright-and-losing-control-of-your-work/
-https://www.ipaustralia.gov.au/
-https://www.nfplaw.org.au/free-resources
-https://jade.io/article/572544
-https://anzlaw.thomsonreuters.com/w-014-9830?transitionType=Default&contextData=(sc.Default)&firstPage=true
-https://www.education.gov.au/hercip/higher-education-research-commercialisation-intellectual-property-framework-practical-guide/4-individual-pathways-guidance/4-4-licensing-ip#toc-when-to-use-a-variation-agreement
-https://www.education.gov.au/hercip/higher-education-research-commercialisation-intellectual-property-framework-practical-guide/5-individual-template-guides/5-11-assignment-agreement
-https://swslawyers.com.au/who-owns-the-copyright-in-work-created-by-an-employee/
-https://www.lexology.com/library/detail.aspx?g=e25d2cc8-7739-4006-96c8-6278eb23c51d
-https://www.claytonutz.com/insights/2010/march/employers-employees-and-intellectual-property-the-saga-of-university-of-western-australia-v-gray
-https://manuals.ipaustralia.gov.au/patent/7.2.8.5-relevant-cases
-https://www.legal500.com/intelligence/australia/intellectual-property/the-importance-of-being-specific-ip-ownership-in-employee-contracts
-https://www.lawcentrallegal.com.au/article.asp?ArticleID=1431
+# Contextual Notes
+- Relevant legislation: s35 of the *Copyright Act 1968* (Cth) defines employer ownership over IP created by employees
+	- **requirements**: must be an employee/employer relationship and the property in question is **made in the course fo employment**
+	- relevant case-law
+		- *Courier Pete Pty Ltd v Metroll Queensland Pty Ltd 2010 FCA 735*
+			- found that *inventing was not within the scope of a sales person's purpose within a company, regardles of the fact that the employee would occassionally contribute to such work*
+			- *the only basis upon which an invention can be said to have been created "in the course of employment" is if it had been created pursuant to a specific direction by the employee to undertake work which results in the creation of the invention.*
+		- *University of Western Australia v Gray [2009] FCAFC 116*
+			- *the inventing done [...] was not within the course of his employment and he retained ownership rights* - **inventing** is covered by different legislation, copyright is separate but **courts define the purpose of employment narrowly**
+	- consideration of whether property was made using work resources or during work hours
+		- *Victoria University of Technology v Wilson [2004] VSC 33*: *the fact that something was invented or designed during work hours would not alone satisfy the course of employment requirement* 
+	- employment agreements
+		- *usually* sufficient to include provisions that assign IP rights to the employer
+		- should contain
+			- detailed description of the employee's duties (assist in establishing that works have been created in the course of their employment)
+			- requirement to transfer rights upon creation
+- The original owner retains **moral rights**
+	- right of attribution, right against false attribution, right of integrity of authorship
+- Relevant items considered by courts in similar IP disputes
+	- is the express assignment clause **an unreasonable restraint of trade**/narrowly construed against the employer
+		- **restraint of trade doctrine** *(contra proferentem)*
+			- *Electrolux Ltd v Hudson [1977] FSR 312* (UK High Court): employee had no inventive or design duties, claiming ownership over all nhe invented in his own time was *beyond what was reasonably necessary to prot4ect the company's legitimate business interests*
+				- **cannot use boilerplate IP assignments to campture creations made out of hours by an employee who is not employed to invent or create that type of property**
+			- *University of Western Australia v Gray [2009] FCAFC 116*: no implied duty to inventq
+	- **course of employment** test

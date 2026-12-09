@@ -26,7 +26,6 @@ You’ll also:
 
 **Energy, motivation and a genuine willingness to learn are a pre-requisite.** Previous sales or business development experience will be well regarded, as will industry experience in pubs, clubs, hospitality, gaming, liquor, security or compliance. An established network across the venue sector is not mandatory but certainly helpful.
   
-
 **How to apply**
 
 Send your CV and a short note about the markets you’ve worked in and a deal you’re proud of to jobs@auscomply.com.au

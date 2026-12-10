@@ -20,8 +20,23 @@
               "icon": "lucide-file",
               "title": "National Business Development Manager (AusComply)"
             }
+          },
+          {
+            "id": "c3c1c93ad7a275fc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file://wsl.localhost/Ubuntu/home/matthewthomas/src/spgs/documentation/portfolio.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "portfolio"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -99,7 +114,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "custos/contracts/General.md",
+                "file": "file://wsl.localhost/Ubuntu/home/matthewthomas/src/spgs/documentation/portfolio.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -174,8 +189,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -188,8 +202,11 @@
       "bases:Create new base": false
     }
   },
-  "active": "5bf6ab6858e1970c",
+  "active": "c3c1c93ad7a275fc",
   "lastOpenFiles": [
+    "applications/interviews/National Business Development Manager (AusComply).md",
+    "file:F:/Recovered/Recovery_20261209_103929/Misc/md/CHANGES.md",
+    "file:F:/Recovered/Recovery_20261209_103929/Misc/md/TODO.md",
     "applications/rejected/Software Engineer (Amazon).md",
     "applications/rejected/Software Engineer II - Organic Growth (Microsoft).md",
     "applications/rejected/Digital Applications Developer (DCCEEW).md",
@@ -205,9 +222,8 @@
     "applications/applied/Software Engineer (SG Fleet).md",
     "applications/applied/Microsoft D365 Developer (Talent).md",
     "applications/applied/AI Platform Engineer (Aware Super).md",
-    "applications/applied/Software Engineer (Resonate CX).md",
+    "applications/rejected/Software Engineer (Resonate CX).md",
     "applications/applied/D365 Technical Consultant (NCS Australia).md",
-    "applications/interviews/National Business Development Manager (AusComply).md",
     "applications/applied/Software Engineer (Resmed).md",
     "pre_march_2027_sprint_and_intakes.md",
     "pathway_comparison.md",
@@ -217,8 +233,6 @@
     "career_and_study_plan.md",
     "applications/ended/Application Support Developer (BOM).md",
     "applications/ended",
-    "applications/draft/Technical Support Officer (UNSW).md",
-    "applications/draft/Application Support Developer (BOM).md",
     "applications/draft",
     "custos/legal",
     "applications/interviews",

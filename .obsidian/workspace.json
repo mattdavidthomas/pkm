@@ -25,10 +25,14 @@
             "id": "c3c1c93ad7a275fc",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "portfolio/compliance-platform-case.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "compliance-platform-case"
             }
           }
         ],
@@ -110,6 +114,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "portfolio/compliance-platform-case.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -188,19 +193,24 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-excalidraw-plugin:New drawing": false,
-      "obsidian-git:Open Git source control": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "63bc83a2198eddce",
+  "active": "c3c1c93ad7a275fc",
   "lastOpenFiles": [
+    "portfolio/planning.md",
+    "portfolio/compliance-platform-case.md",
+    "portfolio/case-study-structure.md",
+    "config/homeserver and switch.md",
+    "portfolio",
     "applications/interviews/National Business Development Manager (AusComply).md",
     "file:F:/Recovered/Recovery_20261209_103929/Misc/md/CHANGES.md",
     "file:F:/Recovered/Recovery_20261209_103929/Misc/md/TODO.md",
@@ -225,17 +235,12 @@
     "pre_march_2027_sprint_and_intakes.md",
     "pathway_comparison.md",
     "learning_plan.md",
-    "custos/legal/resources.md",
-    "custos/legal/ip-asset-register.md",
-    "career_and_study_plan.md",
-    "applications/ended/Application Support Developer (BOM).md",
     "applications/ended",
     "applications/draft",
     "custos/legal",
     "applications/interviews",
     "applications/applied",
     "personal",
-    "applications",
-    "spgs/wellbeing"
+    "applications"
   ]
 }

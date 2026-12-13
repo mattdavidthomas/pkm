@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "custos/legal/ip-asset-register.md",
-                "mode": "preview",
+                "file": "custos/learning/progress-notes.md",
+                "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "ip-asset-register"
+              "title": "progress-notes"
             }
           }
         ],
@@ -126,7 +126,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 218.734375
   },
   "right": {
     "id": "a727cd7f830c6b61",
@@ -233,8 +233,12 @@
   },
   "active": "cbce3095e2a5b168",
   "lastOpenFiles": [
-    "custos/legal/ip-summary.md",
+    "custos/learning/tblAudit.md",
+    "custos/learning/progress-notes.md",
+    "custos/learning/postgres.md",
     "custos/legal/ip-asset-register.md",
+    "custos/learning",
+    "custos/legal/ip-summary.md",
     "custos/legal/resources.md",
     "career_and_study_plan.md",
     "applications/Technical Support Officer (UNSW).md",
@@ -258,16 +262,12 @@
     "applications/Data Analyst (NESA).md",
     "applications/applied/Service Support Analyst (DCJ).md",
     "applications/Safety, Quality Improvement and Development Officer.md",
-    "applications/applied/Administration Officer (DCJ).md",
-    "applications/interviews/National Business Development Manager (AusComply).md",
     "applications/interviews",
-    "applications/applied/System Administrator (Microsoft).md",
     "applications/applied",
     "personal",
     "applications",
     "spgs/wellbeing",
     "spgs",
-    "custos/contracts",
-    "custos/insurance"
+    "custos/contracts"
   ]
 }

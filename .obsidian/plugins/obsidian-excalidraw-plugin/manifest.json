@@ -1,7 +1,11 @@
 {
   "id": "obsidian-excalidraw-plugin",
   "name": "Excalidraw",
+<<<<<<< HEAD
   "version": "2.29.4",
+=======
+  "version": "2.30.0",
+>>>>>>> cb13aa45a1ae4c1fa204c910ca941c39631231d6
   "minAppVersion": "1.8.7",
   "description": "Sketch Your Mind. Edit and view Excalidraw drawings. Enter the world of 4D Visual PKM.",
   "author": "Zsolt Viczian",

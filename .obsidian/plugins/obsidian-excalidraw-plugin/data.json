@@ -1,5 +1,9 @@
 {
   "addDummyTextElement": false,
+<<<<<<< HEAD
+=======
+  "additionalFonts": [],
+>>>>>>> cb13aa45a1ae4c1fa204c910ca941c39631231d6
   "aiDefaultImageGenerationModel": "gpt-image-2.6-flare",
   "aiDefaultMaxOutgoingTokens": 0,
   "aiDefaultMaxResponseTokens": 0,
@@ -625,8 +629,11 @@
   "enableCommandLinks": false,
   "enableOnloadScripts": false,
   "excalidrawMasteryPromoCollapsed": false,
+<<<<<<< HEAD
   "experimantalFourthFont": "Virgil",
   "experimentalEnableFourthFont": false,
+=======
+>>>>>>> cb13aa45a1ae4c1fa204c910ca941c39631231d6
   "experimentalFileTag": "✏️",
   "experimentalFileType": false,
   "experimentalLivePreview": true,
@@ -640,6 +647,14 @@
   "folder": "Excalidraw",
   "fontAssetsPath": "Excalidraw/CJK Fonts",
   "forceWrap": false,
+<<<<<<< HEAD
+=======
+  "frameworkCatalog": [],
+  "frameworkCatalogCheckedAt": 0,
+  "frameworkFolder": "",
+  "frameworkInstalls": {},
+  "frameworksOnBlank": true,
+>>>>>>> cb13aa45a1ae4c1fa204c910ca941c39631231d6
   "gridSettings": {
     "COLOR": "#000000",
     "DYNAMIC_COLOR": true,
@@ -663,10 +678,18 @@
   },
   "latexBoilerplate": "e=mc^2",
   "latexPreambleLocation": "preamble.sty",
+<<<<<<< HEAD
   "library": "deprecated",
   "library2": {
     "libraryItems": [],
     "source": "https://github.com/zsviczian/obsidian-excalidraw-plugin/releases/tag/2.29.4",
+=======
+  "legacyVaultFontPath": null,
+  "library": "deprecated",
+  "library2": {
+    "libraryItems": [],
+    "source": "https://github.com/zsviczian/obsidian-excalidraw-plugin/releases/tag/2.30.0",
+>>>>>>> cb13aa45a1ae4c1fa204c910ca941c39631231d6
     "type": "excalidrawlib",
     "version": 2
   },
@@ -1058,7 +1081,11 @@
   "pngExportScale": 1,
   "previewImageType": "SVG",
   "previewMatchObsidianTheme": false,
+<<<<<<< HEAD
   "previousRelease": "2.29.4",
+=======
+  "previousRelease": "2.30.0",
+>>>>>>> cb13aa45a1ae4c1fa204c910ca941c39631231d6
   "rank": "Bronze",
   "removeTransclusionQuoteSigns": true,
   "renderImageInHoverPreviewForMDNotes": false,
@@ -1067,6 +1094,10 @@
   "renderingConcurrency": 3,
   "scriptEngineSettings": {},
   "scriptFolderPath": "Excalidraw/Scripts",
+<<<<<<< HEAD
+=======
+  "showDrawingEmbedToolbar": true,
+>>>>>>> cb13aa45a1ae4c1fa204c910ca941c39631231d6
   "showLinkBrackets": false,
   "showNewDrawingInEmptyTab": true,
   "showNewVersionNotification": true,
@@ -1094,6 +1125,19 @@
   "urlPrefix": "",
   "useDeclarativeSettings": true,
   "useExcalidrawExtension": true,
+<<<<<<< HEAD
+=======
+  "userFonts": {
+    "favorites": [],
+    "folder": "",
+    "migrationVersion": 0,
+    "network": "offline",
+    "offered": [],
+    "registry": [],
+    "setupComplete": false
+  },
+  "visualResources": {},
+>>>>>>> cb13aa45a1ae4c1fa204c910ca941c39631231d6
   "width": "400",
   "wordWrappingDefault": 0,
   "zoomMax": 30,

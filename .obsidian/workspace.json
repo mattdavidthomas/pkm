@@ -1,28 +1,51 @@
 {
   "main": {
-    "id": "b49e7139f7ab72f5",
+    "id": "9efa7cbba14fa2f4",
     "type": "split",
     "children": [
       {
-        "id": "628d9004887e417d",
+        "id": "3a7ce7739d62dec2",
         "type": "tabs",
+        "dimension": 29.711751662971174,
         "children": [
           {
-            "id": "5bf6ab6858e1970c",
+            "id": "fc899603b23cf2e3",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "applications/interviews/National Business Development Manager (AusComply).md",
+                "file": "portfolio/case-study-structure.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "National Business Development Manager (AusComply)"
+              "title": "case-study-structure"
             }
           },
           {
-            "id": "c3c1c93ad7a275fc",
+            "id": "60f650618ff3d5c2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "portfolio/example-compliance-platform-case.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "example-compliance-platform-case"
+            }
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "1000f98a81098cb6",
+        "type": "tabs",
+        "dimension": 70.28824833702882,
+        "children": [
+          {
+            "id": "96a722f62994367f",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -32,57 +55,24 @@
                 "source": false
               },
               "icon": "lucide-file",
-<<<<<<< HEAD
-              "title": "001-wisr-2026-12-06"
-            }
-          },
-          {
-            "id": "466c25755392d3b4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:/home/matthewthomas/career-ops/reports/002-lending-association-2026-12-06.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "002-lending-association-2026-12-06"
-            }
-          },
-          {
-            "id": "cbce3095e2a5b168",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "custos/learning/progress-notes.md",
-                "mode": "source",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "progress-notes"
-=======
               "title": "compliance-platform-case"
->>>>>>> cb13aa45a1ae4c1fa204c910ca941c39631231d6
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "8d7fa6ebc3a41baf",
+    "id": "9fb9b946883ba663",
     "type": "split",
     "children": [
       {
-        "id": "3d68485aac785a19",
+        "id": "ef14e975864e8bb3",
         "type": "tabs",
         "children": [
           {
-            "id": "63bc83a2198eddce",
+            "id": "4d38eedbd6fe7e72",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -97,7 +87,7 @@
             }
           },
           {
-            "id": "4e690fd5ad0a9e59",
+            "id": "5e34405681fb44f7",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -114,7 +104,7 @@
             }
           },
           {
-            "id": "2900861e513bd19e",
+            "id": "b305358443e7ccf4",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -130,22 +120,18 @@
       }
     ],
     "direction": "horizontal",
-<<<<<<< HEAD
-    "width": 218.734375
-=======
-    "width": 453.5
->>>>>>> cb13aa45a1ae4c1fa204c910ca941c39631231d6
+    "width": 300
   },
   "right": {
-    "id": "a727cd7f830c6b61",
+    "id": "9ae8555f91ca4bc7",
     "type": "split",
     "children": [
       {
-        "id": "b31c552e4207134d",
+        "id": "e57cb6be07bf47c9",
         "type": "tabs",
         "children": [
           {
-            "id": "1e8d6deea01c986f",
+            "id": "448788273e265c87",
             "type": "leaf",
             "state": {
               "type": "backlink",
@@ -164,12 +150,12 @@
             }
           },
           {
-            "id": "0d8542a92aeb4782",
+            "id": "233bc99b1489ebd2",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "custos/contracts/General.md",
+                "file": "portfolio/compliance-platform-case.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -178,7 +164,7 @@
             }
           },
           {
-            "id": "0eefd553560f06e7",
+            "id": "42a542be7ad22eec",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -193,7 +179,7 @@
             }
           },
           {
-            "id": "4d902b28dd76374c",
+            "id": "ac5e5e9f5ef3785d",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -207,12 +193,12 @@
             }
           },
           {
-            "id": "87431906dc03acc6",
+            "id": "4a2a0cc560ed7503",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "custos/contracts/General.md",
+                "file": "portfolio/compliance-platform-case.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -225,7 +211,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -235,87 +222,13 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false,
-      "obsidian-excalidraw-plugin:New drawing": false,
-      "obsidian-git:Open Git source control": false
+      "bases:Create new base": false
     }
   },
-  "active": "c3c1c93ad7a275fc",
+  "active": "96a722f62994367f",
   "lastOpenFiles": [
-<<<<<<< HEAD
-    "custos/learning/tblAudit.md",
-    "custos/learning/progress-notes.md",
-    "custos/learning/postgres.md",
-    "custos/legal/ip-asset-register.md",
-    "custos/learning",
-    "custos/legal/ip-summary.md",
-    "custos/legal/resources.md",
-    "career_and_study_plan.md",
-    "applications/Technical Support Officer (UNSW).md",
-    "pathway_comparison.md",
-    "pre_march_2027_sprint_and_intakes.md",
-    "personal/Future Study.md",
-    "file:/home/matthewthomas/career-ops/reports/003-airwallex-2026-12-06.md",
-    "file:/home/matthewthomas/career-ops/reports/002-lending-association-2026-12-06.md",
-    "file:/home/matthewthomas/career-ops/reports/001-wisr-2026-12-06.md",
-    "personal/Christmas.md",
-    "learning_plan.md",
-    "README.md",
-    "applications/ended/Application Support Developer (BOM).md",
-    "applications/ended",
-    "custos/legal",
-    "custos/Untitled.md",
-    "applications/Service Desk Analyst (eHealth).md",
-    "applications/Systems Support Analyst (Deputy).md",
-    "applications/Business Systems Analyst (NSW SES).md",
-    "applications/Business Systems Analyst NSW SES.md",
-    "applications/Data Analyst (NESA).md",
-    "applications/applied/Service Support Analyst (DCJ).md",
-    "applications/Safety, Quality Improvement and Development Officer.md",
-    "applications/interviews",
-    "applications/applied",
-    "personal",
-    "applications",
-    "spgs/wellbeing",
-    "spgs",
-    "custos/contracts"
-=======
-    "portfolio/planning.md",
+    "portfolio/example-compliance-platform-case.md",
     "portfolio/compliance-platform-case.md",
-    "portfolio/case-study-structure.md",
-    "config/homeserver and switch.md",
-    "portfolio",
-    "applications/interviews/National Business Development Manager (AusComply).md",
-    "file:F:/Recovered/Recovery_20261209_103929/Misc/md/CHANGES.md",
-    "file:F:/Recovered/Recovery_20261209_103929/Misc/md/TODO.md",
-    "applications/rejected/Software Engineer (Amazon).md",
-    "applications/rejected/Software Engineer II - Organic Growth (Microsoft).md",
-    "applications/rejected/Digital Applications Developer (DCCEEW).md",
-    "applications/rejected/System Architect (Red Cross).md",
-    "applications/applied/Technical Business Analyst (Embrava).md",
-    "applications/applied/Full Stack dotNET Developer (Adactin).md",
-    "applications/applied/System Administrator (RFS).md",
-    "applications/applied/dotNET Full Stack Engineer (Synechron).md",
-    "applications/rejected",
-    "applications/applied/Software Engineer (HUB24).md",
-    "applications/applied/Software Engineer - Legislation (Thomson Reuters).md",
-    "applications/applied/Untitled",
-    "applications/rejected/Software Engineer (SG Fleet).md",
-    "applications/applied/Microsoft D365 Developer (Talent).md",
-    "applications/applied/AI Platform Engineer (Aware Super).md",
-    "applications/rejected/Software Engineer (Resonate CX).md",
-    "applications/applied/D365 Technical Consultant (NCS Australia).md",
-    "applications/applied/Software Engineer (Resmed).md",
-    "pre_march_2027_sprint_and_intakes.md",
-    "pathway_comparison.md",
-    "learning_plan.md",
-    "applications/ended",
-    "applications/draft",
-    "custos/legal",
-    "applications/interviews",
-    "applications/applied",
-    "personal",
-    "applications"
->>>>>>> cb13aa45a1ae4c1fa204c910ca941c39631231d6
+    "portfolio/case-study-structure.md"
   ]
 }

@@ -4,7 +4,7 @@ Microsoft 365 and Power Platform Administration
 
 # Executive Summary
 
-I work across Microsoft 365 and Power Platform capabilities to support secure business applications and organisational workflows. My experience spans identity, application hosting, governance, reporting, automation and release operations.
+I worked across Microsoft 365 and Power Platform ecosystem to support secure business applications and organisational workflows. My experience spans identity, application hosting, governance, reporting, automation and release operations.
 
 The work combines application development with practical platform administration:
 

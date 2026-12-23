@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "config/projects/yourls-password-protection.md",
+                "file": "custos/legal/ip-summary.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "yourls-password-protection"
+              "title": "ip-summary"
             }
           }
         ]
@@ -86,7 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 403.5
   },
   "right": {
     "id": "9ae8555f91ca4bc7",
@@ -102,7 +102,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "portfolio/compliance-platform-case.md",
+                "file": "custos/legal/ip-summary.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -177,8 +177,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -193,21 +192,10 @@
   },
   "active": "fc899603b23cf2e3",
   "lastOpenFiles": [
-    "config/projects/yourls-qr-code.md",
-    "config/projects/yourls-password-protection.md",
-    "config/projects/yourls-oauth2-auto-login-plugin.md",
-    "config/firewall.md",
-    "config/projects",
-    "config/certbot.md",
-    "education/adelaide/2027-t1-psych1019/Psychology 1A.md",
-    "education/adelaide/2027-t1-psych1028/Personal and Professional Development.md",
-    "education/adelaide/2027-t1-psych1028",
-    "education/adelaide/2027-t1-psych1019",
-    "personal/Christmas.md",
-    "education/adelaide/2027",
-    "education/adelaide",
-    "education",
-    "applications/applied/Untitled.md",
+    "custos/legal/ip-asset-register.md",
+    "custos/legal/resources.md",
+    "custos/legal/ip-summary.md",
+    "applications/draft/Daily Operations Coordinator.md",
     "portfolio/cases/homelab-case.md",
     "portfolio/cases/m365-admin-case.md",
     "portfolio/cases/integration-admin-case.md",
@@ -227,6 +215,11 @@
     "portfolio/integration-admin-case-sensitive.md",
     "portfolio/homelab-case.md",
     "portfolio/homelab-case-sensitive.md",
+    "portfolio/compliance-platform-case.md",
+    "portfolio/compliance-platform-case-sensitive.md",
+    "portfolio/archive/m365-admin-case.md",
+    "portfolio/archive/integration-case.md",
+    "portfolio/archive/homelab-case.md",
     "portfolio/archive"
   ]
 }

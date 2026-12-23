@@ -11,28 +11,20 @@
             "id": "fc899603b23cf2e3",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
-            }
-          },
-          {
-            "id": "02e6276b1adaae41",
-            "type": "leaf",
-            "state": {
               "type": "markdown",
               "state": {
-                "file": "portfolio/cases/homelab-case.md",
+                "file": "config/projects/yourls-password-protection.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "homelab-case"
+              "title": "yourls-password-protection"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -199,8 +191,24 @@
       "bases:Create new base": false
     }
   },
-  "active": "02e6276b1adaae41",
+  "active": "fc899603b23cf2e3",
   "lastOpenFiles": [
+    "config/projects/yourls-qr-code.md",
+    "config/projects/yourls-password-protection.md",
+    "config/projects/yourls-oauth2-auto-login-plugin.md",
+    "config/firewall.md",
+    "config/projects",
+    "config/certbot.md",
+    "education/adelaide/2027-t1-psych1019/Psychology 1A.md",
+    "education/adelaide/2027-t1-psych1028/Personal and Professional Development.md",
+    "education/adelaide/2027-t1-psych1028",
+    "education/adelaide/2027-t1-psych1019",
+    "personal/Christmas.md",
+    "education/adelaide/2027",
+    "education/adelaide",
+    "education",
+    "applications/applied/Untitled.md",
+    "portfolio/cases/homelab-case.md",
     "portfolio/cases/m365-admin-case.md",
     "portfolio/cases/integration-admin-case.md",
     "portfolio/cases/compliance-platform-case.md",
@@ -211,7 +219,6 @@
     "portfolio/sensitive-cases/integration-admin-case-sensitive.md",
     "portfolio/sensitive-cases/homelab-case-sensitive.md",
     "portfolio/sensitive-cases/compliance-platform-case-sensitive.md",
-    "portfolio/cases/homelab-case.md",
     "portfolio/cases",
     "portfolio/sensitive-cases",
     "portfolio/m365-admin-case.md",
@@ -220,15 +227,6 @@
     "portfolio/integration-admin-case-sensitive.md",
     "portfolio/homelab-case.md",
     "portfolio/homelab-case-sensitive.md",
-    "portfolio/compliance-platform-case.md",
-    "portfolio/compliance-platform-case-sensitive.md",
-    "portfolio/archive/m365-admin-case.md",
-    "portfolio/archive/integration-case.md",
-    "portfolio/archive/homelab-case.md",
-    "portfolio/archive/compliance-platform-case.md",
-    "portfolio/archive",
-    "portfolio/integration-case.md",
-    "portfolio/case-study-structure.md",
-    "portfolio/example-compliance-platform-case.md"
+    "portfolio/archive"
   ]
 }

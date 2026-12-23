@@ -1,0 +1,1 @@
+https://github.com/seandrickson/YOURLS-QRCode-Plugin

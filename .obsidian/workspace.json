@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "custos/legal/ip-summary.md",
+                "file": "education/adelaide/2027-t1-psych1019/Psychology 1A.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ip-summary"
+              "title": "Psychology 1A"
             }
           }
         ]
@@ -86,7 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 403.5
+    "width": 229.0530548095703
   },
   "right": {
     "id": "9ae8555f91ca4bc7",
@@ -102,7 +102,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "custos/legal/ip-summary.md",
+                "file": "education/adelaide/2027-t1-psych1019/Psychology 1A.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -177,7 +177,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -192,9 +193,15 @@
   },
   "active": "fc899603b23cf2e3",
   "lastOpenFiles": [
+    "config/fedora-vm-bridge-network.md",
+    "config/projects/homeserver-safe-recover.md",
+    "config/projects/omada-cloud-controller.md",
+    "config/omada-switch.md",
+    "Pasted image 20261224162045.png",
+    "config/ntopng.md",
+    "custos/legal/ip-summary.md",
     "custos/legal/ip-asset-register.md",
     "custos/legal/resources.md",
-    "custos/legal/ip-summary.md",
     "applications/draft/Daily Operations Coordinator.md",
     "portfolio/cases/homelab-case.md",
     "portfolio/cases/m365-admin-case.md",
@@ -215,11 +222,6 @@
     "portfolio/integration-admin-case-sensitive.md",
     "portfolio/homelab-case.md",
     "portfolio/homelab-case-sensitive.md",
-    "portfolio/compliance-platform-case.md",
-    "portfolio/compliance-platform-case-sensitive.md",
-    "portfolio/archive/m365-admin-case.md",
-    "portfolio/archive/integration-case.md",
-    "portfolio/archive/homelab-case.md",
     "portfolio/archive"
   ]
 }

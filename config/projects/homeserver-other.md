@@ -1,0 +1,5 @@
+- Beszel - complete setup https://copilot.cloud.microsoft/chat/conversation/1d92c394-196b-44f0-8048-b1d198494b06
+- Paperless ngx https://docs.paperless-ngx.com/
+- nextcloud https://nextcloud.com/home-users/
+- it tools https://github.com/corentinth/it-tools
+- syncthing
